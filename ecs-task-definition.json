@@ -1,0 +1,53 @@
+{
+  "family": "modueltech-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::[ACCOUNT_ID]:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::[ACCOUNT_ID]:role/ecsTaskRole",
+  "containerDefinitions": [
+    {
+      "name": "modueltech-container",
+      "image": "[ACCOUNT_ID].dkr.ecr.[REGION].amazonaws.com/modueltech:latest",
+      "portMappings": [
+        {
+          "containerPort": 3000,
+          "protocol": "tcp"
+        }
+      ],
+      "essential": true,
+      "environment": [
+        {
+          "name": "NODE_ENV",
+          "value": "production"
+        },
+        {
+          "name": "NEXT_PUBLIC_APP_URL",
+          "value": "https://www.modueltech.nl"
+        }
+      ],
+      "secrets": [
+        {
+          "name": "DATABASE_URL",
+          "valueFrom": "arn:aws:secretsmanager:[REGION]:[ACCOUNT_ID]:secret:modueltech/database-url"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/modueltech",
+          "awslogs-region": "[REGION]",
+          "awslogs-stream-prefix": "ecs"
+        }
+      },
+      "healthCheck": {
+        "command": ["CMD-SHELL", "curl -f http://localhost:3000/ || exit 1"],
+        "interval": 30,
+        "timeout": 5,
+        "retries": 3,
+        "startPeriod": 60
+      }
+    }
+  ]
+}

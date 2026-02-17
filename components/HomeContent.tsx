@@ -4,6 +4,8 @@ import Link from 'next/link'
 import { ArrowRight, Shield, Zap, TrendingUp, HeadphonesIcon, Clock, Award, Users, Sparkles, CheckCircle2 } from 'lucide-react'
 import Section from '@/components/Section'
 import FeatureCard from '@/components/FeatureCard'
+import Expertise from '@/components/Expertise'
+import Testimonials from '@/components/Testimonials'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function HomeContent() {
@@ -84,8 +86,13 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* Promise Section - Modern Cards */}
+      {/* Expertise Section */}
       <Section background="gray">
+        <Expertise />
+      </Section>
+
+      {/* Promise Section - Modern Cards */}
+      <Section background="white">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             {t.home.promise.title}
@@ -117,6 +124,11 @@ export default function HomeContent() {
             description={t.home.promise.personalDesc}
           />
         </div>
+      </Section>
+
+      {/* Testimonials Section */}
+      <Section background="gray">
+        <Testimonials />
       </Section>
 
       {/* Core Values Section - Premium Design */}
@@ -203,7 +215,7 @@ export default function HomeContent() {
                 href="/contact"
                 className="group inline-flex items-center justify-center rounded-xl bg-white px-8 py-4 text-lg font-semibold text-primary-600 shadow-xl transition-all hover:scale-105 hover:shadow-2xl"
               >
-                Neem contact op
+                Plan een gratis consult
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link

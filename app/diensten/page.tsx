@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { Server, Cloud, Code, HeadphonesIcon, ArrowRight } from 'lucide-react'
 import Section from '@/components/Section'
 import ServiceCard from '@/components/ServiceCard'
+import TechnicalSpecs from '@/components/TechnicalSpecs'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function DienstenPage() {
@@ -47,6 +48,12 @@ export default function DienstenPage() {
             <strong className="text-primary-400 font-semibold">{t.services.managedHosting.whyTitle}</strong> {t.services.managedHosting.whyText}
           </p>
         </div>
+
+        <TechnicalSpecs
+          title={t.services.managedHosting.technical.title}
+          specs={t.services.managedHosting.technical}
+          accentColor="primary"
+        />
       </Section>
 
       {/* Progress2Cloud */}
@@ -59,6 +66,12 @@ export default function DienstenPage() {
             features={t.services.progress2Cloud.features}
           />
         </div>
+
+        <TechnicalSpecs
+          title={t.services.progress2Cloud.technical.title}
+          specs={t.services.progress2Cloud.technical}
+          accentColor="accent"
+        />
 
         <div className="mt-12 bg-gradient-to-r from-accent-500/10 to-primary-500/10 border-l-4 border-accent-500 p-8 rounded-r-2xl max-w-5xl mx-auto backdrop-blur-sm">
           <p className="text-neutral-300 leading-relaxed">
@@ -83,6 +96,12 @@ export default function DienstenPage() {
             <strong className="text-primary-400 font-semibold">{t.services.development.whyTitle}</strong> {t.services.development.whyText}
           </p>
         </div>
+
+        <TechnicalSpecs
+          title={t.services.development.technical.title}
+          specs={t.services.development.technical}
+          accentColor="primary"
+        />
       </Section>
 
       {/* Support */}
@@ -101,6 +120,12 @@ export default function DienstenPage() {
             <strong className="text-accent-400 font-semibold">{t.services.support.whyTitle}</strong> {t.services.support.whyText}
           </p>
         </div>
+
+        <TechnicalSpecs
+          title={t.services.support.technical.title}
+          specs={t.services.support.technical}
+          accentColor="accent"
+        />
       </Section>
 
       {/* CTA Section - Modern */}
@@ -115,13 +140,21 @@ export default function DienstenPage() {
             <p className="text-xl text-white/90 mb-10 max-w-2xl mx-auto">
               {t.services.cta.subtitle}
             </p>
-            <Link
-              href="/contact"
-              className="group inline-flex items-center justify-center rounded-xl bg-white px-8 py-4 text-lg font-semibold text-primary-600 shadow-xl transition-all hover:scale-105 hover:shadow-2xl"
-            >
-              {t.services.cta.button}
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                href="/contact"
+                className="group inline-flex items-center justify-center rounded-xl bg-white px-8 py-4 text-lg font-semibold text-primary-600 shadow-xl transition-all hover:scale-105 hover:shadow-2xl"
+              >
+                Plan een gratis consult
+                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center rounded-xl bg-white/10 backdrop-blur-sm border-2 border-white/30 px-8 py-4 text-lg font-semibold text-white transition-all hover:bg-white/20"
+              >
+                Vraag een offerte aan
+              </Link>
+            </div>
           </div>
         </div>
       </Section>

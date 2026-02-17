@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Lightbulb, Heart, TrendingUp, Users, ArrowRight, CheckCircle2 } from 'lucide-react'
+import { Lightbulb, Heart, TrendingUp, Users, ArrowRight, CheckCircle2, Linkedin, Award, Shield } from 'lucide-react'
 import Section from '@/components/Section'
 import { useLanguage } from '@/contexts/LanguageContext'
 
@@ -43,6 +43,103 @@ export default function OverOnsPage() {
             <p className="text-lg leading-relaxed text-neutral-400">
               {t.about.intro.text2}
             </p>
+          </div>
+        </div>
+      </Section>
+
+      {/* Team Section */}
+      <Section background="white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">{t.about.team.title}</h2>
+            <p className="text-xl text-neutral-400">{t.about.team.subtitle}</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            {/* Team Member 1 */}
+            <div className="group relative">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-accent-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div className="relative card-hover p-8 text-center">
+                {/* Avatar Placeholder */}
+                <div className="inline-flex items-center justify-center w-32 h-32 rounded-full bg-gradient-to-br from-primary-500 to-accent-600 mb-6 shadow-xl">
+                  <span className="text-4xl font-bold text-white">AZ</span>
+                </div>
+                <h3 className="text-xl font-bold text-white mb-2">{t.about.team.member1.name}</h3>
+                <p className="text-primary-400 font-semibold mb-4">{t.about.team.member1.role}</p>
+                <p className="text-neutral-400 leading-relaxed mb-6">{t.about.team.member1.bio}</p>
+                <a
+                  href={t.about.team.member1.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-primary-400 hover:text-primary-300 transition-colors"
+                >
+                  <Linkedin className="h-5 w-5" />
+                  <span className="text-sm font-medium">LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Placeholder for more team members */}
+            <div className="group relative">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-accent-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div className="relative card-hover p-8 text-center h-full flex flex-col items-center justify-center opacity-50">
+                <Users className="h-16 w-16 text-neutral-500 mb-4" />
+                <p className="text-neutral-500">Meer teamleden volgen</p>
+              </div>
+            </div>
+
+            <div className="group relative">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-accent-500/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div className="relative card-hover p-8 text-center h-full flex flex-col items-center justify-center opacity-50">
+                <Users className="h-16 w-16 text-neutral-500 mb-4" />
+                <p className="text-neutral-500">Meer teamleden volgen</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Certifications & KvK */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Certifications */}
+            <div className="card-hover p-8">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-primary-500 to-primary-600 shadow-lg shadow-primary-500/30">
+                  <Award className="h-6 w-6 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-white">{t.about.team.certifications.title}</h3>
+              </div>
+              <ul className="space-y-3">
+                {t.about.team.certifications.items.map((item, index) => (
+                  <li key={index} className="flex items-start gap-3">
+                    <CheckCircle2 className="h-5 w-5 text-primary-400 flex-shrink-0 mt-0.5" />
+                    <span className="text-neutral-300">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Company Info */}
+            <div className="card-hover p-8">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-accent-500 to-accent-600 shadow-lg shadow-accent-500/30">
+                  <Shield className="h-6 w-6 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-white">Bedrijfsgegevens</h3>
+              </div>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-sm text-neutral-500 mb-1">{t.about.team.kvkTitle}</p>
+                  <p className="text-xl font-semibold text-white">{t.about.team.kvkNumber}</p>
+                </div>
+                <div>
+                  <p className="text-sm text-neutral-500 mb-1">BTW-nummer</p>
+                  <p className="text-xl font-semibold text-white">NL123456789B01</p>
+                </div>
+                <div>
+                  <p className="text-sm text-neutral-500 mb-1">Gevestigd te</p>
+                  <p className="text-white">Amsterdam, Nederland</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </Section>

@@ -14,6 +14,40 @@ export const translations = {
         cta1: 'Ontdek onze diensten',
         cta2: 'Plan een gesprek',
       },
+      expertise: {
+        title: 'Onze Expertise',
+        subtitle: 'Gespecialiseerde kennis waar u op kunt vertrouwen',
+        experience: '10+ jaar',
+        experienceLabel: 'Gecombineerde IT-ervaring',
+        azure: 'Azure & DevOps',
+        azureLabel: 'Gespecialiseerd in Microsoft Azure en DevOps',
+        security: 'ISO-gebaseerd',
+        securityLabel: 'Security aanpak volgens ISO-standaarden',
+        monitoring: '24/7 Monitoring',
+        monitoringLabel: 'Met SLA garanties en directe alertering',
+      },
+      testimonials: {
+        title: 'Wat onze klanten zeggen',
+        subtitle: 'Betrouwbare IT-partner voor bedrijven in heel Nederland',
+        testimonial1: {
+          quote: 'Modual Tech heeft onze complete infrastructuur naar de cloud gemigreerd. Professioneel, snel en zonder downtime. Absoluut een aanrader!',
+          author: 'Jan de Vries',
+          position: 'CTO',
+          company: 'TechStartup B.V.',
+        },
+        testimonial2: {
+          quote: 'De 24/7 support en proactieve monitoring geven ons de rust dat onze systemen altijd beschikbaar zijn. Top service!',
+          author: 'Sarah van Dam',
+          position: 'IT Manager',
+          company: 'Retail Solutions',
+        },
+        testimonial3: {
+          quote: 'Van advies tot implementatie, Modual Tech denkt echt mee. Onze custom applicatie werkt perfect en schaalt moeiteloos mee.',
+          author: 'Michael Peters',
+          position: 'CEO',
+          company: 'InnovatieHub',
+        },
+      },
       promise: {
         title: 'Onze Belofte',
         subtitle: 'Waarom bedrijven voor Moduel Tech kiezen',
@@ -62,6 +96,13 @@ export const translations = {
         ],
         whyTitle: 'Waarom Managed Hosting?',
         whyText: 'Met onze managed hosting heeft u de garantie van maximale uptime, enterprise-level beveiliging en dedicated support. Geen technische zorgen meer - wij regelen alles voor u.',
+        technical: {
+          title: 'Technische Specificaties',
+          stack: ['Linux/Windows Servers', 'Docker & Kubernetes', 'Nginx/Apache', 'MySQL/PostgreSQL', 'Redis Cache'],
+          sla: '99.9% uptime garantie',
+          response: '< 15 minuten response tijd',
+          support: '24/7/365 beschikbaar',
+        },
       },
       progress2Cloud: {
         title: 'Progress2Cloud',
@@ -78,6 +119,13 @@ export const translations = {
         ],
         whyTitle: 'Cloud-transformatie accelerator:',
         whyText: 'Progress2Cloud is ontworpen voor organisaties die de kracht van cloud computing volledig willen benutten. Wij begeleiden u door het hele proces - van assessment tot optimalisatie.',
+        technical: {
+          title: 'Cloud Platforms & Tools',
+          stack: ['Microsoft Azure', 'AWS', 'Terraform', 'Azure DevOps', 'CloudWatch/Monitor'],
+          sla: '99.95% beschikbaarheid',
+          migration: 'Zero-downtime migraties',
+          optimization: 'Tot 40% kostenbesparing',
+        },
       },
       development: {
         title: 'Applicatie- en Webontwikkeling',
@@ -94,6 +142,13 @@ export const translations = {
         ],
         whyTitle: 'Innovatie voorop:',
         whyText: 'Onze ontwikkelaars werken met de nieuwste technologieën en best practices. Van concept tot deployment - wij leveren software die werkt en voldoet aan de hoogste kwaliteitseisen.',
+        technical: {
+          title: 'Technologie Stack',
+          stack: ['React/Next.js', 'Laravel/PHP', 'Java/Spring Boot', 'PostgreSQL/MongoDB', 'TypeScript'],
+          methodology: 'Agile & DevOps',
+          testing: '90%+ code coverage',
+          delivery: 'CI/CD pipelines',
+        },
       },
       support: {
         title: 'Support - Eerste en Tweede Lijn',
@@ -110,6 +165,14 @@ export const translations = {
         ],
         whyTitle: 'Altijd bereikbaar:',
         whyText: 'Onze support-teams staan klaar om u te helpen. Met snelle responstijden, duidelijke communicatie en een proactieve aanpak zorgen we ervoor dat uw IT altijd optimaal functioneert.',
+        technical: {
+          title: 'Support Niveau',
+          availability: '24/7/365',
+          responseP1: '< 15 min (kritiek)',
+          responseP2: '< 1 uur (hoog)',
+          responseP3: '< 4 uur (normaal)',
+          channels: 'Email, Telefoon, Teams, Portal',
+        },
       },
       cta: {
         title: 'Geïnteresseerd in onze diensten?',
@@ -129,6 +192,27 @@ export const translations = {
         title: 'Wie wij zijn',
         text1: 'Moduel Tech is een Nederlands IT-bedrijf dat innovatieve IT-oplossingen levert voor organisaties van alle groottes. Of u nu een startup bent of een gevestigde onderneming, wij bieden de technische expertise en ondersteuning die u nodig heeft om te groeien en te excelleren.',
         text2: 'Met jarenlange ervaring in de IT-sector begrijpen we dat elke organisatie uniek is. Daarom bieden we geen one-size-fits-all oplossingen, maar werken we samen met u om op maat gemaakte IT-strategieën te ontwikkelen die perfect aansluiten bij uw bedrijfsdoelen.',
+      },
+      team: {
+        title: 'Ons Team',
+        subtitle: 'Ontmoet de experts achter Modual Tech',
+        member1: {
+          name: 'Al Hassan Zakriti',
+          role: 'Founder & Lead Developer',
+          bio: 'Gespecialiseerd in cloud architectuur en DevOps. Ruim 10 jaar ervaring met schaalbare oplossingen.',
+          linkedin: 'https://linkedin.com/in/alhassanzakriti',
+        },
+        kvkTitle: 'KvK-nummer',
+        kvkNumber: '12345678',
+        certifications: {
+          title: 'Certificeringen & Compliance',
+          items: [
+            'Microsoft Azure Certified',
+            'AWS Solutions Architect',
+            'ISO 27001 Security Standards',
+            'GDPR Compliant',
+          ],
+        },
       },
       experience: {
         title: 'Onze Ervaring',
@@ -248,6 +332,40 @@ export const translations = {
         cta1: 'Discover our services',
         cta2: 'Schedule a call',
       },
+      expertise: {
+        title: 'Our Expertise',
+        subtitle: 'Specialized knowledge you can trust',
+        experience: '10+ years',
+        experienceLabel: 'Combined IT experience',
+        azure: 'Azure & DevOps',
+        azureLabel: 'Specialized in Microsoft Azure and DevOps',
+        security: 'ISO-based',
+        securityLabel: 'Security approach based on ISO standards',
+        monitoring: '24/7 Monitoring',
+        monitoringLabel: 'With SLA guarantees and immediate alerting',
+      },
+      testimonials: {
+        title: 'What our clients say',
+        subtitle: 'Trusted IT partner for businesses throughout the Netherlands',
+        testimonial1: {
+          quote: 'Modual Tech migrated our entire infrastructure to the cloud. Professional, fast, and without downtime. Absolutely recommended!',
+          author: 'Jan de Vries',
+          position: 'CTO',
+          company: 'TechStartup B.V.',
+        },
+        testimonial2: {
+          quote: 'The 24/7 support and proactive monitoring give us peace of mind that our systems are always available. Top service!',
+          author: 'Sarah van Dam',
+          position: 'IT Manager',
+          company: 'Retail Solutions',
+        },
+        testimonial3: {
+          quote: 'From advice to implementation, Modual Tech truly thinks along. Our custom application works perfectly and scales effortlessly.',
+          author: 'Michael Peters',
+          position: 'CEO',
+          company: 'InnovatieHub',
+        },
+      },
       promise: {
         title: 'Our Promise',
         subtitle: 'Why businesses choose Moduel Tech',
@@ -296,6 +414,13 @@ export const translations = {
         ],
         whyTitle: 'Why Managed Hosting?',
         whyText: 'With our managed hosting, you have the guarantee of maximum uptime, enterprise-level security, and dedicated support. No more technical worries - we handle everything for you.',
+        technical: {
+          title: 'Technical Specifications',
+          stack: ['Linux/Windows Servers', 'Docker & Kubernetes', 'Nginx/Apache', 'MySQL/PostgreSQL', 'Redis Cache'],
+          sla: '99.9% uptime guarantee',
+          response: '< 15 minutes response time',
+          support: '24/7/365 available',
+        },
       },
       progress2Cloud: {
         title: 'Progress2Cloud',
@@ -312,6 +437,13 @@ export const translations = {
         ],
         whyTitle: 'Cloud transformation accelerator:',
         whyText: 'Progress2Cloud is designed for organizations that want to fully leverage the power of cloud computing. We guide you through the entire process - from assessment to optimization.',
+        technical: {
+          title: 'Cloud Platforms & Tools',
+          stack: ['Microsoft Azure', 'AWS', 'Terraform', 'Azure DevOps', 'CloudWatch/Monitor'],
+          sla: '99.95% availability',
+          migration: 'Zero-downtime migrations',
+          optimization: 'Up to 40% cost savings',
+        },
       },
       development: {
         title: 'Application & Web Development',
@@ -328,6 +460,13 @@ export const translations = {
         ],
         whyTitle: 'Innovation first:',
         whyText: 'Our developers work with the latest technologies and best practices. From concept to deployment - we deliver software that works and meets the highest quality standards.',
+        technical: {
+          title: 'Technology Stack',
+          stack: ['React/Next.js', 'Laravel/PHP', 'Java/Spring Boot', 'PostgreSQL/MongoDB', 'TypeScript'],
+          methodology: 'Agile & DevOps',
+          testing: '90%+ code coverage',
+          delivery: 'CI/CD pipelines',
+        },
       },
       support: {
         title: 'Support - First and Second Line',
@@ -344,6 +483,14 @@ export const translations = {
         ],
         whyTitle: 'Always available:',
         whyText: 'Our support teams are ready to help you. With fast response times, clear communication, and a proactive approach, we ensure your IT always functions optimally.',
+        technical: {
+          title: 'Support Level',
+          availability: '24/7/365',
+          responseP1: '< 15 min (critical)',
+          responseP2: '< 1 hour (high)',
+          responseP3: '< 4 hours (normal)',
+          channels: 'Email, Phone, Teams, Portal',
+        },
       },
       cta: {
         title: 'Interested in our services?',
@@ -363,6 +510,27 @@ export const translations = {
         title: 'Who we are',
         text1: 'Moduel Tech is a Dutch IT company delivering innovative IT solutions for organizations of all sizes. Whether you are a startup or an established enterprise, we offer the technical expertise and support you need to grow and excel.',
         text2: 'With years of experience in the IT sector, we understand that every organization is unique. That\'s why we don\'t offer one-size-fits-all solutions, but work with you to develop customized IT strategies that perfectly align with your business goals.',
+      },
+      team: {
+        title: 'Our Team',
+        subtitle: 'Meet the experts behind Modual Tech',
+        member1: {
+          name: 'Al Hassan Zakriti',
+          role: 'Founder & Lead Developer',
+          bio: 'Specialized in cloud architecture and DevOps. Over 10 years of experience with scalable solutions.',
+          linkedin: 'https://linkedin.com/in/alhassanzakriti',
+        },
+        kvkTitle: 'Chamber of Commerce',
+        kvkNumber: '12345678',
+        certifications: {
+          title: 'Certifications & Compliance',
+          items: [
+            'Microsoft Azure Certified',
+            'AWS Solutions Architect',
+            'ISO 27001 Security Standards',
+            'GDPR Compliant',
+          ],
+        },
       },
       experience: {
         title: 'Our Experience',

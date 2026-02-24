@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Server, Cloud, Code, HeadphonesIcon, ArrowRight } from 'lucide-react'
+import { Server, Cloud, Code, HeadphonesIcon, BarChart3, ArrowRight } from 'lucide-react'
 import Section from '@/components/Section'
 import ServiceCard from '@/components/ServiceCard'
 import TechnicalSpecs from '@/components/TechnicalSpecs'
@@ -125,6 +125,30 @@ export default function DienstenPage() {
           title={t.services.support.technical.title}
           specs={t.services.support.technical}
           accentColor="accent"
+        />
+      </Section>
+
+      {/* Data Analytics */}
+      <Section background="white">
+        <div className="max-w-5xl mx-auto">
+          <ServiceCard
+            icon={BarChart3}
+            title={t.services.dataAnalytics.title}
+            description={t.services.dataAnalytics.description}
+            features={t.services.dataAnalytics.features}
+          />
+        </div>
+
+        <div className="mt-12 bg-gradient-to-r from-primary-500/10 to-accent-500/10 border-l-4 border-primary-500 p-8 rounded-r-2xl max-w-5xl mx-auto backdrop-blur-sm">
+          <p className="text-neutral-300 leading-relaxed">
+            <strong className="text-primary-400 font-semibold">{t.services.dataAnalytics.whyTitle}</strong> {t.services.dataAnalytics.whyText}
+          </p>
+        </div>
+
+        <TechnicalSpecs
+          title={t.services.dataAnalytics.technical.title}
+          specs={t.services.dataAnalytics.technical}
+          accentColor="primary"
         />
       </Section>
 

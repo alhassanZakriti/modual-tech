@@ -131,8 +131,8 @@ export default function OverOnsPage() {
                   <p className="text-xl font-semibold text-white">{t.about.team.kvkNumber}</p>
                 </div>
                 <div>
-                  <p className="text-sm text-neutral-500 mb-1">BTW-nummer</p>
-                  <p className="text-xl font-semibold text-white">NL123456789B01</p>
+                  <p className="text-sm text-neutral-500 mb-1">{t.about.team.btwTitle}</p>
+                  <p className="text-xl font-semibold text-white">{t.about.team.btwNumber}</p>
                 </div>
                 <div>
                   <p className="text-sm text-neutral-500 mb-1">Gevestigd te</p>

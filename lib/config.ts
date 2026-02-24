@@ -6,13 +6,15 @@ export const AppConfig = {
   },
   contact: {
     email: 'info@modueltech.nl',
-    phone: '+31 (0)20 123 4567',
+    phone: '+31208094569',
+    phoneFormatted: '+31 (0)20 809 4569',
     address: {
-      street: 'Adresstraat 123',
-      city: '1234 AB Amsterdam',
+      street: 'Laaederhoogtweg 25',
+      city: '1101 EB Amsterdam',
       country: 'Nederland',
     },
-    kvk: '12345678',
+    kvk: '99490595',
+    btw: 'NL869012745B01',
   },
   social: {
     // Add social media links here when available

@@ -1,9 +1,10 @@
 'use client'
 
 import Link from 'next/link'
-import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react'
+import { Mail, Phone, MapPin, ArrowUpRight, Cloud, Code, Headset, BarChart3 } from 'lucide-react'
 import Logo from '@/components/Logo'
 import { useLanguage } from '@/contexts/LanguageContext'
+import { AppConfig } from '@/lib/config'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -89,30 +90,49 @@ export default function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold text-white mb-4 uppercase tracking-wider">{t.footer.services}</h3>
-            <ul className="space-y-3">
-              <li className="text-neutral-400 text-sm">{t.footer.servicesItems.managedHosting}</li>
-              <li className="text-neutral-400 text-sm">{t.footer.servicesItems.progress2Cloud}</li>
-              <li className="text-neutral-400 text-sm">{t.footer.servicesItems.development}</li>
-              <li className="text-neutral-400 text-sm">{t.footer.servicesItems.support}</li>
+            <h3 className="text-sm font-bold text-white mb-5 uppercase tracking-wider">{t.footer.services}</h3>
+            <ul className="space-y-3.5">
+              <li className="group flex items-start gap-2 text-neutral-400 hover:text-white transition-colors duration-200 cursor-default">
+                <Cloud className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary-400 group-hover:text-primary-300 transition-colors" />
+                <span className="text-sm font-medium">{t.footer.servicesItems.progress2Cloud}</span>
+              </li>
+              <li className="group flex items-start gap-2 text-neutral-400 hover:text-white transition-colors duration-200 cursor-default">
+                <Code className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary-400 group-hover:text-primary-300 transition-colors" />
+                <span className="text-sm font-medium">{t.footer.servicesItems.development}</span>
+              </li>
+              <li className="group flex items-start gap-2 text-neutral-400 hover:text-white transition-colors duration-200 cursor-default">
+                <Headset className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary-400 group-hover:text-primary-300 transition-colors" />
+                <span className="text-sm font-medium">{t.footer.servicesItems.support}</span>
+              </li>
+              <li className="group flex items-start gap-2 text-neutral-400 hover:text-white transition-colors duration-200 cursor-default">
+                <BarChart3 className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary-400 group-hover:text-primary-300 transition-colors" />
+                <span className="text-sm font-medium">{t.footer.servicesItems.dataAnalytics}</span>
+              </li>
             </ul>
           </div>
 
           {/* Contact Info */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold text-white mb-4 uppercase tracking-wider">{t.footer.contact}</h3>
+            <h3 className="text-sm font-bold text-white mb-5 uppercase tracking-wider">{t.footer.contact}</h3>
             <ul className="space-y-4">
-              <li className="flex items-start space-x-3 text-neutral-400 text-sm group">
-                <MapPin className="h-5 w-5 flex-shrink-0 mt-0.5 text-neutral-500 group-hover:text-primary-400 transition-colors" />
-                <span>Adresstraat 123<br />1234 AB Amsterdam</span>
+              <li className="flex items-start gap-3 text-neutral-400 text-sm group">
+                <MapPin className="h-5 w-5 flex-shrink-0 mt-0.5 text-primary-400/80 group-hover:text-primary-400 transition-colors" />
+                <span className="leading-relaxed">
+                  {AppConfig.contact.address.street}<br />
+                  {AppConfig.contact.address.city}
+                </span>
               </li>
-              <li className="flex items-center space-x-3 text-neutral-400 text-sm group hover:text-white transition-colors">
-                <Phone className="h-5 w-5 flex-shrink-0 text-neutral-500 group-hover:text-primary-400 transition-colors" />
-                <a href="tel:+31201234567">+31 (0)20 123 4567</a>
+              <li className="flex items-center gap-3 text-neutral-400 text-sm group">
+                <Phone className="h-5 w-5 flex-shrink-0 text-primary-400/80 group-hover:text-primary-400 transition-colors" />
+                <a href={`tel:${AppConfig.contact.phone}`} className="hover:text-white transition-colors">
+                  {AppConfig.contact.phoneFormatted}
+                </a>
               </li>
-              <li className="flex items-center space-x-3 text-neutral-400 text-sm group hover:text-white transition-colors">
-                <Mail className="h-5 w-5 flex-shrink-0 text-neutral-500 group-hover:text-primary-400 transition-colors" />
-                <a href="mailto:info@modueltech.nl">info@modueltech.nl</a>
+              <li className="flex items-center gap-3 text-neutral-400 text-sm group">
+                <Mail className="h-5 w-5 flex-shrink-0 text-primary-400/80 group-hover:text-primary-400 transition-colors" />
+                <a href={`mailto:${AppConfig.contact.email}`} className="hover:text-white transition-colors break-all">
+                  {AppConfig.contact.email}
+                </a>
               </li>
             </ul>
           </div>
@@ -120,23 +140,29 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-neutral-800/50">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-6">
             <p className="text-neutral-500 text-sm">
               © {currentYear} Moduel Tech. {t.footer.rights}
             </p>
-            <div className="flex items-center gap-6">
-              <p className="text-neutral-400 text-sm">
-                KvK: 12345678
-              </p>
-              <div className="flex gap-4">
-                <Link href="#" className="text-neutral-500 hover:text-white text-sm transition-colors">
-                  Privacy
-                </Link>
-                <Link href="#" className="text-neutral-500 hover:text-white text-sm transition-colors">
-                  Voorwaarden
-                </Link>
+            <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+              <div className="flex items-center gap-4 text-neutral-400 text-sm">
+                <span className="text-neutral-500">KvK:</span>
+                <span className="font-medium">{AppConfig.contact.kvk}</span>
+              </div>
+              <div className="hidden sm:block w-px h-4 bg-neutral-700"></div>
+              <div className="flex items-center gap-4 text-neutral-400 text-sm">
+                <span className="text-neutral-500">BTW:</span>
+                <span className="font-medium">{AppConfig.contact.btw}</span>
               </div>
             </div>
+          </div>
+          <div className="flex justify-center gap-6">
+            <Link href="#" className="text-neutral-500 hover:text-white text-sm transition-colors">
+              Privacy
+            </Link>
+            <Link href="#" className="text-neutral-500 hover:text-white text-sm transition-colors">
+              Voorwaarden
+            </Link>
           </div>
         </div>
       </div>

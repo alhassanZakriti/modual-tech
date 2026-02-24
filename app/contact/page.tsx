@@ -111,9 +111,16 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="mt-10 p-6 card rounded-2xl border-l-4 border-primary-500">
-              <h3 className="text-lg font-semibold text-white mb-2">{t.contact.info.kvk}</h3>
-              <p className="text-neutral-400">{t.contact.info.kvkValue}</p>
+            <div className="mt-10 space-y-4">
+              <div className="p-6 card rounded-2xl border-l-4 border-primary-500">
+                <h3 className="text-lg font-semibold text-white mb-2">{t.contact.info.kvk}</h3>
+                <p className="text-neutral-400">{t.contact.info.kvkValue}</p>
+              </div>
+              
+              <div className="p-6 card rounded-2xl border-l-4 border-accent-500">
+                <h3 className="text-lg font-semibold text-white mb-2">{t.contact.info.btw}</h3>
+                <p className="text-neutral-400">{t.contact.info.btwValue}</p>
+              </div>
             </div>
           </div>
 

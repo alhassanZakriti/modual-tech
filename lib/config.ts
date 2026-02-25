@@ -5,9 +5,9 @@ export const AppConfig = {
     url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
   },
   contact: {
-    email: 'info@modueltech.nl',
-    phone: '+31208094569',
-    phoneFormatted: '+31 (0)20 809 4569',
+    email: 'info@modual.tech',
+    phone: '+31624570327',
+    phoneFormatted: '+31 6 24 57 03 27',
     address: {
       street: 'Laaederhoogtweg 25',
       city: '1101 EB Amsterdam',

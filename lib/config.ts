@@ -9,7 +9,7 @@ export const AppConfig = {
     phone: '+31624570327',
     phoneFormatted: '+31 6 24 57 03 27',
     address: {
-      street: 'Laaederhoogtweg 25',
+      street: 'Laarderhoogtweg 25',
       city: '1101 EB Amsterdam',
       country: 'Nederland',
     },
